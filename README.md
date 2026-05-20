@@ -61,18 +61,26 @@ from sklearn.cluster import KMeans
 -------------------
 
 1️⃣ Data Loading
+
 Imported customer dataset using Pandas.
+
 2️⃣ Data Cleaning
+
 Checked missing values
 Removed duplicates
 Verified dataset consistency
+
 3️⃣ Data Preprocessing
+
 Encoded categorical features
 Applied feature scaling
+
 4️⃣ Exploratory Data Analysis (EDA)
+
 Analyzed customer demographics
 Visualized income and spending distributions
 Identified customer behavior patterns
+
 5️⃣ Data Visualization
 
 Created visualizations using:
@@ -81,13 +89,17 @@ Bar plots
 Histograms
 Scatter plots
 Heatmaps
+
 6️⃣ Dimensionality Reduction
+
 Applied PCA (Principal Component Analysis) for feature reduction and visualization.
+
 7️⃣ Clustering
 
 Used clustering techniques to segment customers:
 
 K-Means Clustering
+
 8️⃣ Customer Segmentation
 
 Grouped customers into different categories such as:
